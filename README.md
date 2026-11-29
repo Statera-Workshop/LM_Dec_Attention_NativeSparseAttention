@@ -1,10 +1,3 @@
-<!-- PAI-SG-LINKS:BEGIN -->
-## Project Links
-
-- [Project Portal](https://statera-workshop.github.io/#repo-lm_dec_attention_nativesparseattention)
-- [Statera Workshop Portal](https://statera-workshop.github.io/)
-<!-- PAI-SG-LINKS:END -->
-
 # LM_Dec_Attention_NativeSparseAttention
 
 NativeSparseAttention - Attention family, decoder-only byte-level language model, standardised in the Statera Working Group Language Model library.
@@ -31,6 +24,9 @@ All models share one protocol: 256-byte vocabulary, dim 512, 6 layers, 8 heads x
 - Causality check: pass (largest change of earlier outputs 0.0e+00)
 - Overfit check (4 x 256 bytes): 5.798 -> 0.001 nats, pass
 - LM-02 enwik8 (200M tokens): valid 1.490 / test 1.480 bits per byte
+- LM-02 enwik8 (200M tokens, seed 2): valid 1.495 / test 1.490 bits per byte
+- LM-02 enwik8 (200M tokens, seed 3): valid 1.488 / test 1.475 bits per byte
+- LM-02 enwik8 (1B tokens): valid 1.372 / test 1.372 bits per byte
 - Peak GPU memory at length 2048 (batch 1): train 5617 MB, inference 322 MB
 - Peak GPU memory at length 8192 (batch 1): train OOM, inference 1218 MB
 - LM-05 recall `lm05v3`: 4 pairs @ 512: 0.02 (keys removed 0.02); 4 pairs @ 2048: 0.02 (keys removed 0.02); 16 pairs @ 512: 0.02 (keys removed 0.02); 16 pairs @ 2048: 0.01 (keys removed 0.02)
